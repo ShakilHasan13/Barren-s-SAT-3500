@@ -1,0 +1,7 @@
+{
+  "name": "Barron's SAT 3500 Words",
+  "description": "A comprehensive English learning application featuring Barron's SAT 3500 word list, AI-powered insights, and interactive quiz modes.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
